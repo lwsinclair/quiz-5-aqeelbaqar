@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_transpose_flatten_dm",
+  "source_file": "quiz 5-AqeelBaqar.sas",
+  "source_blob_sha": "a88390c7098960d02185c2ea8a593d0872ca7af9",
+  "source_commit": "b712bb3d01cb4c291c23e5ba5b42f1d62f42c397",
+  "tier": "real_data",
+  "notes": "Diagnosis->diabetes->transpose->flat2 pipeline; flags DM via in:('250','E10','E11') prefix match; classdat.nhrdiagnosis mocked with 10 inline rows."
+}

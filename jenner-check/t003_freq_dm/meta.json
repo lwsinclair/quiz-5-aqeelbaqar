@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_freq_dm",
+  "source_file": "quiz 5-AqeelBaqar.sas",
+  "source_blob_sha": "a88390c7098960d02185c2ea8a593d0872ca7af9",
+  "source_commit": "b712bb3d01cb4c291c23e5ba5b42f1d62f42c397",
+  "tier": "real_data",
+  "notes": "Final one-way PROC FREQ of the DM indicator on the linked study population; finallink mocked inline."
+}

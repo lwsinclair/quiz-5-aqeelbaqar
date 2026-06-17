@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sql_leftjoin_spine",
+  "source_file": "quiz 5-AqeelBaqar.sas",
+  "source_blob_sha": "a88390c7098960d02185c2ea8a593d0872ca7af9",
+  "source_commit": "b712bb3d01cb4c291c23e5ba5b42f1d62f42c397",
+  "tier": "real_data",
+  "notes": "PROC SQL left join of study spine to per-encounter DM flag (flat2), then fill missing DM with 0; classdat sources mocked inline."
+}

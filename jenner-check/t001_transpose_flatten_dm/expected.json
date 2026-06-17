@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T22:56:48.885182+00:00",
+  "_captured_run_id": "r_019ed7ccc15074b2a62755b5ab7898ae",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC TRANSPOSE data=diabetes",
+    "NOTE: Wrote diabetes (10 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 7 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+                                                   The FREQ Procedure
+
+                                Cumulative    Cumulative
+DM    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+0             7     58.33            7        58.33
+1             5     41.67           12       100.00
